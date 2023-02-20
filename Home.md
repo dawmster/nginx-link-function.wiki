@@ -1,1 +1,1 @@
-Welcome to the nginx-link-function wiki!
+Welcome to the nginx-link-function wiki! Feel free to update the wiki if you have something to share :)
